@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apeldoorn</title>
+
+<style>
+/* MOBILE FIRST */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;    
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+.links {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.rechts {
+    background-color: #d8ecff;
+    padding: 20px;
+}
+
+.artikel {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.artikel img {
+    width: 120px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.artikel-tekst {
+    flex: 1;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* MEDIAQUERY */
+@media only screen and (min-width: 768px) {
+
+    main {
+        display: grid;
+        grid-template-columns: 2fr 9fr;
+    }
+
+    .links {
+        min-height: 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    
+    <h1>
+     Apeldoorn
+    </h1>
+</header>
+
+
+<main>
+
+    <section class="links">
+        <h2>5 Feitjes over Apeldoorn</h2>
+        <ul>
+            <li>Apeldoorn ligt op de Veluwe.</li>
+            <li>Paleis Het Loo is een bekende bezienswaardigheid.</li>
+            <li>De stad heeft ruim 165.000 inwoners.</li>
+            <li>De Apenheul trekt jaarlijks veel bezoekers.</li>
+            <li>Apeldoorn staat bekend om zijn groene omgeving.</li>
+        </ul>
+    </section>
+
+    <section class="rechts">
+
+        <div class="artikel">
+            <div class="artikel-tekst">
+                <h2>Paleis Het Loo</h2>
+                <p>
+                    Paleis Het Loo is één van de bekendste toeristische attracties van
+                    Apeldoorn. Het voormalige koninklijke paleis beschikt over prachtige
+                    tuinen, historische zalen en diverse tentoonstellingen. Jaarlijks
+                    bezoeken duizenden toeristen deze bijzondere locatie.
+                </p>
+            </div>
+            <img src="C:\Users\sndrb\OneDrive\Afbeeldingen\Palace_Het_Loo_Apeldoorn.jpg"
+                 alt="Paleis Het Loo">
+        </div>
+
+        <div class="artikel">
+            <div class="artikel-tekst">
+                <h2>Apenheul</h2>
+                <p>
+                    De Apenheul is een uniek dierenpark waar verschillende apensoorten
+                    vrij tussen de bezoekers kunnen rondlopen. Het park biedt educatieve
+                    activiteiten en is een populaire bestemming voor gezinnen en
+                    natuurliefhebbers.
+                </p>
+            </div>
+            <img src="C:\Users\sndrb\OneDrive\Afbeeldingen\apenheul.jpg"
+                 alt="Apenheul">
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>&copy; 2026 Website over Apeldoorn</p>
+</footer>
+
+</body>
+</html>
